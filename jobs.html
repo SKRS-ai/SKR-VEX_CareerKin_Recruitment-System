@@ -91,12 +91,12 @@
 <section class="page-hero">
   <div class="eyebrow">CareerKin Exchange</div>
   <h1>Live Job Feed</h1>
-  <p id="jobSub">Openings across the exchange, matched to verified tiers. Vetted candidates receive priority review — your proof travels with your application.</p>
+  <p id="jobSub">Openings across the exchange, matched to verified tiers. Vetted candidates receive priority review — your proof travels with your application. Live Search reaches across the whole exchange from this one box: every kinship's openings and the verified member registry, no page-hopping.</p>
 </section>
 <section class="section tight">
   <div class="wrap" style="max-width:1000px">
     <div class="boutique-tools">
-      <input type="search" id="jobSearch" placeholder="Filter by kinship or keyword…" aria-label="Filter jobs">
+      <input type="search" id="jobSearch" placeholder="Live Search — jobs and verified members across all 104 kinships…" aria-label="Live Search jobs and the verified registry">
       <select id="jobKinship" aria-label="Choose a kinship" style="padding:14px;border:1px solid var(--line-soft);border-radius:8px;font-family:var(--sans)"></select>
     </div>
     <div id="jobList" style="margin-top:24px"></div>
@@ -119,25 +119,65 @@
     var m = window.KIN_DATA.PROFESSIONS.filter(function(p){ return p.toLowerCase() === fromUrl.toLowerCase(); })[0];
     if (m) sel.value = m;
   }
+  function jobCard(j, p){
+    var card = document.createElement('div');
+    card.className = 'job-card';
+    card.innerHTML = '<span class="vetted-tag">✓ SKR-VEX Verified Listing · Min. ' + window.KIN_DATA.TIER_LABEL[j.tier] + '</span>' +
+      '<h3 style="font-family:var(--sans)">' + j.title + '</h3>' +
+      '<div style="color:#0B4F9E;font-weight:600">' + j.company + ' · ' + p + '</div>' +
+      '<div class="job-meta">📍 ' + j.loc + ' &nbsp;|&nbsp; 💰 ' + j.salary + '</div>' +
+      '<p style="color:#3D4E66">This role is compatible with the CareerKin tiered verification system. Vetted candidates receive priority review.</p>' +
+      '<a href="register.html" class="btn btn-dark btn-sm">Apply via CareerKin</a>';
+    return card;
+  }
   function render(){
     var prof = sel.value;
     var q = search.value.trim().toLowerCase();
-    var profs = prof ? [prof] : withMembers.concat(window.KIN_DATA.PROFESSIONS.filter(function(p){ return withMembers.indexOf(p)===-1; }).slice(0,6));
     list.innerHTML = '';
     var shown = 0;
+    if (q) {
+      /* Live Search: a query reaches across the full standing data
+         layer — openings in ALL 104 kinships plus the verified member
+         registry — without opening each page. */
+      var profs = prof ? [prof] : window.KIN_DATA.PROFESSIONS;
+      profs.forEach(function(p){
+        window.KIN_DATA.jobsFor(p).forEach(function(j){
+          var hay = (j.title + ' ' + j.company + ' ' + p + ' ' + j.loc).toLowerCase();
+          if (hay.indexOf(q) === -1) return;
+          list.appendChild(jobCard(j, p));
+          shown++;
+        });
+      });
+      var memberHits = window.KIN_DATA.MEMBERS.filter(function(m){
+        if (prof && m.profession !== prof) return false;
+        var hay = (m.name + ' ' + m.profession + ' ' + m.employer + ' ' + m.location + ' ' + m.cipher + ' ' + m.vex).toLowerCase();
+        return hay.indexOf(q) !== -1;
+      });
+      if (memberHits.length) {
+        var head = document.createElement('h2');
+        head.style.cssText = 'font-family:var(--sans);font-size:1.15rem;margin:30px 0 6px';
+        head.textContent = 'Verified members matching “' + search.value.trim() + '”';
+        list.appendChild(head);
+        memberHits.forEach(function(m){
+          var card = document.createElement('div');
+          card.className = 'job-card';
+          card.innerHTML = '<span class="vetted-tag">✓ Anchored Member · ' + window.KIN_DATA.TIER_LABEL[m.tier] + '</span>' +
+            '<h3 style="font-family:var(--sans)">' + m.name + '</h3>' +
+            '<div style="color:#0B4F9E;font-weight:600">' + m.profession + ' · ' + m.employer + '</div>' +
+            '<div class="job-meta">📍 ' + m.location + ' &nbsp;|&nbsp; Integrity Score ' + m.integrity + ' / 100</div>' +
+            '<p style="color:#3D4E66">Anchored in the Public Registry — full standing, badges and ledger status live on the registry record.</p>' +
+            '<a href="registry.html?q=' + encodeURIComponent(m.name) + '" class="btn btn-dark btn-sm">View in the Registry</a>';
+          list.appendChild(card);
+          shown++;
+        });
+      }
+      if (!shown) list.innerHTML = '<p style="color:#6B778C">No openings or anchored members match that search yet.</p>';
+      return;
+    }
+    var profs = prof ? [prof] : withMembers.concat(window.KIN_DATA.PROFESSIONS.filter(function(p){ return withMembers.indexOf(p)===-1; }).slice(0,6));
     profs.forEach(function(p){
       window.KIN_DATA.jobsFor(p).forEach(function(j){
-        var hay = (j.title + ' ' + j.company + ' ' + p).toLowerCase();
-        if (q && hay.indexOf(q) === -1) return;
-        var card = document.createElement('div');
-        card.className = 'job-card';
-        card.innerHTML = '<span class="vetted-tag">✓ SKR-VEX Verified Listing · Min. ' + window.KIN_DATA.TIER_LABEL[j.tier] + '</span>' +
-          '<h3 style="font-family:var(--sans)">' + j.title + '</h3>' +
-          '<div style="color:#0B4F9E;font-weight:600">' + j.company + ' · ' + p + '</div>' +
-          '<div class="job-meta">📍 ' + j.loc + ' &nbsp;|&nbsp; 💰 ' + j.salary + '</div>' +
-          '<p style="color:#3D4E66">This role is compatible with the CareerKin tiered verification system. Vetted candidates receive priority review.</p>' +
-          '<a href="register.html" class="btn btn-dark btn-sm">Apply via CareerKin</a>';
-        list.appendChild(card);
+        list.appendChild(jobCard(j, p));
         shown++;
       });
     });
@@ -176,6 +216,7 @@
     <div class="footer-brand">
       <img src="assets/logo-lockup.svg" alt="Official III logo — Integrity Identification Index, Est. 2024" loading="lazy" width="300" height="215">
       <p>© 2026 Integrity Identification Index, Inc. | All Records Managed by Solomon Kin LLC.</p>
+      <p style="font-size:.85rem;color:#6B778C">Verification powered by REALAiiD™</p>
     </div>
     <div class="network-line">The Solomon Kin Network: <a href="https://solomonkinllc.com">Solomon Kin LLC</a> · <a href="https://solomonkinrecords.com">Solomon Kin Records</a> · <a href="https://castaistars.com">Cast AI Stars</a> · <a href="https://kinrealmpictures.com">KinRealm</a> · <a href="https://realaiid.com">REALAiiD</a> · <a href="https://harborlinkpartners.com">HarborLink Partners</a> · <a href="https://solomonkinconstruction.com">Solomon Kin Construction</a> · <a href="https://kinyellow.com">Kin Yellow</a></div>
   </div>

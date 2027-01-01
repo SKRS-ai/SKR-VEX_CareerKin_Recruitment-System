@@ -96,8 +96,17 @@
 <section class="section tight">
   <div class="wrap">
     <div class="form-card" style="max-width:820px">
-      <div class="notice-box" style="margin-top:0">✨ <strong>Internal Listing:</strong> your job will be pinned to the top of its kinship category for verified members.</div>
+      <div class="notice-box" style="margin-top:0">🛡️ <strong>Verification is symmetric.</strong> Candidates are verified before they are seen — and <strong>every employer is verified before they post</strong>. Step 1 below is the gate: no verified employer, no listing.</div>
+      <div class="notice-box">✨ <strong>Internal Listing:</strong> your job will be pinned to the top of its kinship category for verified members.</div>
       <form id="jobForm">
+        <h3 style="font-family:var(--sans);margin:6px 0 14px">Step 1 — Employer Verification</h3>
+        <div class="grid grid-2" style="gap:18px">
+          <div class="form-group"><label for="empName">Employer Legal Name</label><input id="empName" type="text" placeholder="e.g. Innovation Hub LLC" required></div>
+          <div class="form-group"><label for="empEmail">Employer Work Email</label><input id="empEmail" type="email" placeholder="you@yourcompany.com" required></div>
+        </div>
+        <div class="form-group"><label for="empReg">Business Registration or EIN (verification reference)</label><input id="empReg" type="text" placeholder="e.g. EIN 12-3456789 or state registration no." required></div>
+        <div class="form-group"><label style="display:flex;gap:10px;align-items:flex-start;font-weight:400"><input id="empAttest" type="checkbox" required style="margin-top:4px"> <span>I attest that I am authorized to hire for this employer and that the business details above are accurate. I understand the listing publishes only after employer verification clears.</span></label></div>
+        <h3 style="font-family:var(--sans);margin:26px 0 14px">Step 2 — Your Opening</h3>
         <div class="form-group"><label for="jt">Job Title</label><input id="jt" type="text" placeholder="e.g. Senior Project Manager" required></div>
         <div class="grid grid-2" style="gap:18px">
           <div class="form-group"><label for="kinSelect">Category (Kinship)</label><select id="kinSelect" required></select></div>
@@ -111,7 +120,7 @@
         </div>
         <div class="form-msg" id="postMsg"></div>
         <button class="btn btn-gold btn-block" type="submit">Publish to CareerKin Exchange</button>
-        <p style="font-size:.85rem;color:#6B778C;margin-top:14px">Publishing activates with your partner account on the unified platform. Listings are reviewed against the registry's anti-fraud protocol before they pin.</p>
+        <p style="font-size:.85rem;color:#6B778C;margin-top:14px">Publishing activates with your partner account on the unified platform once employer verification clears. Listings are then reviewed against the registry's anti-fraud protocol before they pin.</p>
       </form>
     </div>
   </div>
@@ -126,8 +135,17 @@
   document.getElementById('jobForm').addEventListener('submit', function(e){
     e.preventDefault();
     var msg = document.getElementById('postMsg');
+    var verified = document.getElementById('empName').value.trim() &&
+      document.getElementById('empEmail').value.trim() &&
+      document.getElementById('empReg').value.trim() &&
+      document.getElementById('empAttest').checked;
+    if (!verified) {
+      msg.className = 'form-msg show err';
+      msg.textContent = 'Employer verification is the gate: complete Step 1 — employer legal name, work email, registration reference and the attestation — before this listing can be received. Every employer is verified before they post.';
+      return;
+    }
     msg.className = 'form-msg show ok';
-    msg.textContent = 'Listing received. Sign in with your partner account to complete publication — your ad will appear at the top of the results for its kinship category.';
+    msg.textContent = 'Employer verification received and listing accepted for review. Sign in with your partner account to complete publication — once verification clears, your ad will appear at the top of the results for its kinship category.';
   });
 })();
 </script>
@@ -159,6 +177,7 @@
     <div class="footer-brand">
       <img src="assets/logo-lockup.svg" alt="Official III logo — Integrity Identification Index, Est. 2024" loading="lazy" width="300" height="215">
       <p>© 2026 Integrity Identification Index, Inc. | All Records Managed by Solomon Kin LLC.</p>
+      <p style="font-size:.85rem;color:#6B778C">Verification powered by REALAiiD™</p>
     </div>
     <div class="network-line">The Solomon Kin Network: <a href="https://solomonkinllc.com">Solomon Kin LLC</a> · <a href="https://solomonkinrecords.com">Solomon Kin Records</a> · <a href="https://castaistars.com">Cast AI Stars</a> · <a href="https://kinrealmpictures.com">KinRealm</a> · <a href="https://realaiid.com">REALAiiD</a> · <a href="https://harborlinkpartners.com">HarborLink Partners</a> · <a href="https://solomonkinconstruction.com">Solomon Kin Construction</a> · <a href="https://kinyellow.com">Kin Yellow</a></div>
   </div>
