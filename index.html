@@ -1,140 +1,212 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SKR-VEX | CareerKin Recruitment Exchange</title>
-    <style>
-        :root {
-            --kin-blue: #0052cc;
-            --vetted-green: #00875a;
-            --dark-vault: #172b4d;
-            --bg-light: #f4f5f7;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>III | KinIDIndex — The Global Standard for Character Verification</title>
+<meta name="description" content="KinIDIndex is the professional registry where talent is verified up front: the Integrity Identification Index (III) anchors identity, credentials, character and proof of work — powered by the SKR-VEX CareerKin protocol.">
+<link rel="canonical" href="https://kinidindex.com/index.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="KinIDIndex — Integrity Identification Index">
+<meta property="og:title" content="III | KinIDIndex — The Global Standard for Character Verification">
+<meta property="og:description" content="KinIDIndex is the professional registry where talent is verified up front: the Integrity Identification Index (III) anchors identity, credentials, character and proof of work — powered by the SKR-VEX CareerKin protocol.">
+<meta property="og:url" content="https://kinidindex.com/index.html">
+<meta property="og:image" content="https://kinidindex.com/assets/logo-lockup.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="III | KinIDIndex — The Global Standard for Character Verification">
+<meta name="twitter:description" content="KinIDIndex is the professional registry where talent is verified up front: the Integrity Identification Index (III) anchors identity, credentials, character and proof of work — powered by the SKR-VEX CareerKin protocol.">
+<meta name="twitter:image" content="https://kinidindex.com/assets/logo-lockup.svg">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Integrity Identification Index", "alternateName": ["III", "KinIDIndex", "SKR-VEX CareerKin"], "url": "https://kinidindex.com/", "logo": "https://kinidindex.com/assets/logo-lockup.svg", "foundingDate": "2024", "description": "The global standard for character verification and the professional registry where talent is verified up front \u2014 identity, credentials, character and proof of work, anchored before the first interview.", "parentOrganization": {"@type": "Organization", "name": "Solomon Kin LLC"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "KinIDIndex", "url": "https://kinidindex.com/", "potentialAction": {"@type": "SearchAction", "target": "https://kinidindex.com/registry.html?q={query}", "query-input": "required name=query"}}</script>
 
-        body { font-family: 'Inter', system-ui, sans-serif; margin: 0; background: var(--bg-light); color: #172b4d; }
-        
-        /* Professional Header */
-        nav { background: white; padding: 15px 5%; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
-        .logo { font-weight: 800; font-size: 1.6rem; color: var(--kin-blue); letter-spacing: -1px; }
-        .logo span { color: #6b778c; font-weight: 400; }
-
-        header { text-align: center; padding: 80px 20px; background: white; border-bottom: 1px solid #ebecf0; }
-        h1 { font-size: 3.2rem; margin: 0; color: var(--dark-vault); letter-spacing: -2px; }
-        .hero-p { font-size: 1.25rem; color: #505f79; max-width: 650px; margin: 20px auto; line-height: 1.6; }
-
-        /* The Grid System */
-        .grid-label { padding: 40px 5% 10px; font-weight: bold; text-transform: uppercase; color: #6b778c; letter-spacing: 1px; font-size: 0.9rem; }
-        
-        .boutique-grid { 
-            display: grid; 
-            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); 
-            gap: 20px; 
-            padding: 20px 5%; 
-        }
-
-        .prof-card { 
-            background: white; 
-            padding: 30px 20px; 
-            border-radius: 12px; 
-            text-decoration: none; 
-            color: var(--dark-vault); 
-            text-align: center;
-            border: 1px solid #dfe1e6;
-            transition: all 0.3s cubic-bezier(0.165, 0.84, 0.44, 1);
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-        }
-
-        .prof-card:hover { 
-            border-color: var(--kin-blue);
-            transform: translateY(-5px);
-            box-shadow: 0 12px 24px rgba(9, 30, 66, 0.08);
-        }
-
-        .prof-card h3 { margin: 0; font-size: 1.1rem; }
-        .prof-card span { font-size: 0.8rem; color: var(--vetted-green); font-weight: bold; margin-top: 8px; text-transform: uppercase; }
-
-        /* Action Section */
-        .cta-bar { background: var(--dark-vault); color: white; padding: 60px 5%; text-align: center; margin-top: 60px; }
-        .btn { padding: 16px 32px; border-radius: 6px; text-decoration: none; font-weight: 600; display: inline-block; margin: 10px; transition: 0.2s; }
-        .btn-green { background: var(--vetted-green); color: white; }
-        .btn-blue { background: var(--kin-blue); color: white; }
-
-        footer { text-align: center; padding: 40px; color: #6b778c; font-size: 0.9rem; }
-    </style>
 </head>
 <body>
-
-    <nav>
-        <div class="logo">SKR-VEX <span>CareerKin</span></div>
-        <div>
-            <a href="login.html" style="text-decoration: none; color: #505f79; font-weight: 600; margin-right: 20px;">Log In</a>
-            <a href="register.html" class="btn-blue" style="padding: 10px 20px; border-radius: 5px; text-decoration: none; color: white;">Join the Registry</a>
-        </div>
+<header class="site-header">
+  <div class="nav-inner">
+    <a class="brand" href="index.html" aria-label="KinIDIndex home">
+      <img src="assets/logo-mark.svg" alt="III — Integrity Identification Index shield logo" width="42" height="46">
+      <span class="brand-text">
+        <span class="brand-name">Kin<em>ID</em>Index</span>
+        <span class="brand-sub">Integrity Identification Index</span>
+      </span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="registry.html">Registry</a>
+<a href="categories.html">The Boutique</a>
+<a href="jobs.html">Jobs</a>
+<a href="verification.html">Verification</a>
+<a href="enterprise.html">Enterprise</a>
+<a href="community.html">Community</a>
+<a href="pricing.html">Pricing</a>
+      <a href="login.html" id="navLogin">Log In</a>
+      <a href="register.html" class="nav-cta">Join the Registry</a>
     </nav>
+    <button class="nav-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navOverlay"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<div class="nav-overlay" id="navOverlay" role="dialog" aria-label="Site navigation">
+  <div class="nav-overlay-head">
+    <a class="brand" href="index.html"><img src="assets/logo-mark.svg" alt="III shield logo" width="38" height="42"><span class="brand-text"><span class="brand-name">Kin<em>ID</em>Index</span></span></a>
+    <button class="nav-close" aria-label="Close navigation menu">Close ✕</button>
+  </div>
+  <div class="nav-group"><h4>The Market</h4><a href="index.html">Home<small>Your character is your most valuable asset</small></a>
+<a href="categories.html">The Boutique<small>104 verified kinships, A–Z</small></a>
+<a href="registry.html">Public Registry<small>Every anchored member, searchable</small></a>
+<a href="jobs.html">Live Job Feed<small>Openings matched to verified tiers</small></a>
+<a href="success.html">Success Stories<small>Kinship in action</small></a>
+<a href="community.html">Kinship Forum<small>The verified community</small></a></div>
+<div class="nav-group"><h4>Identity Vault</h4><a href="register.html">Join the Registry<small>Create your digital ID</small></a>
+<a href="login.html">Log In<small>Return to your vault</small></a>
+<a href="dashboard.html">Member Dashboard<small>Your vault, activity and alerts</small></a>
+<a href="profile.html">Verified Profile<small>The public proof page</small></a>
+<a href="certificate.html">Tier 3 Certificate<small>Print-ready verification certificate</small></a>
+<a href="verify.html">Verification Retrieval<small>Look up an III-Cipher</small></a>
+<a href="mobile-app.html">Mobile Vault<small>Your identity, in your pocket</small></a></div>
+<div class="nav-group"><h4>Business Tools</h4><a href="recruit.html">Recruiter Pipeline<small>Vetted talent, zero-lag</small></a>
+<a href="partner-post.html">Post a Job<small>Partner classifieds</small></a>
+<a href="enterprise.html">Enterprise Solutions<small>EII ratings, API, bulk onboarding</small></a>
+<a href="demo.html">Request a Demo<small>A guided tour of the protocol</small></a>
+<a href="messages.html">Secure Messaging<small>Timed-access document exchange</small></a>
+<a href="pricing.html">Pricing<small>Verification levels & memberships</small></a></div>
+<div class="nav-group"><h4>The Protocol</h4><a href="about.html">The Protocol<small>System philosophy & the Vault Standard</small></a>
+<a href="verification.html">Science of Integrity<small>How verification works</small></a>
+<a href="cape-ledger.html">The Cape Ledger<small>Good deeds, permanently recorded</small></a>
+<a href="tree-protocol.html">Tree Protocol<small>Legacy & family archival</small></a>
+<a href="help.html">Help Center<small>Answers for kin and recruiters</small></a>
+<a href="appeals.html">Disputes & Appeals<small>Resolution and character appeals</small></a>
+<a href="status.html">System Status<small>Live network transparency</small></a>
+<a href="press.html">Press Kit<small>Brand assets & media</small></a>
+<a href="legal.html">The Legal Door<small>Self-licensing & compliance</small></a>
+<a href="privacy.html">Privacy — SSN Vault<small>How your data is protected</small></a>
+<a href="terms.html">Terms of Character<small>The rules of the kinship</small></a>
+<a href="sitemap.html">Network Architecture<small>Every node of the index</small></a></div>
 
-    <header>
-        <h1>The Professional Registry</h1>
-        <p class="hero-p">A secure community where talent is verified upfront. Shop for "Kin" by profession and hire with 100% confidence in their credentials.</p>
-        <div style="margin-top: 30px;">
-            <a href="register.html" class="btn btn-green">I Want To Be Vetted</a>
-            <a href="recruit.html" class="btn btn-blue">I Am Looking To Hire</a>
-        </div>
-    </header>
+</div>
 
-    <div class="grid-label">Boutique Categories (A-Z)</div>
-    <main class="boutique-grid" id="profGrid">
-        </main>
+<section class="hero">
+  <img class="mark" src="assets/logo-mark.svg" alt="III shield — three gold pillars under the crimson Cape, the mark of the Integrity Identification Index" width="107" height="118">
+  <div class="eyebrow" style="color:var(--gold)">Integrity Identification Index · Est. 2024</div>
+  <h1>Your Character is Your Most Valuable Asset.</h1>
+  <p>In an era of digital anonymity, the Integrity Identification Index is the global gold standard for human verification. We don't just verify who you are; we certify the value of what you've done — and put it in front of the recruiters who hire on proof.</p>
+  <div class="hero-actions">
+    <a class="btn btn-gold" href="register.html">Anchor Your Identity</a>
+    <a class="btn btn-outline" href="recruit.html">I Am Looking To Hire</a>
+  </div>
+</section>
 
-    <section class="cta-bar">
-        <h2>Zero-Lag Recruitment</h2>
-        <p>Why wait 2 weeks for a background check? Our members are Tiered by verified data.</p>
-    </section>
+<section class="section">
+  <div class="wrap">
+    <div class="grid grid-2" style="align-items:start;gap:56px">
+      <div>
+        <div class="eyebrow">Why You Need the Index</div>
+        <h2>Background checks look for what you did wrong. The III records what you do right.</h2>
+        <p class="lede">Traditional screening hunts for negatives and takes weeks. The Index anchors your identity, verifies your credentials and your work — down to the geographic coordinates where you did it — and archives your good deeds in a permanent character ledger. Without an Identity Anchor, your legacy is undocumented and your character is unverified.</p>
+        <p><a class="btn btn-dark" href="verification.html">The Science of Integrity</a></p>
+      </div>
+      <div>
+        <div class="card" style="margin-bottom:22px"><span class="icon">◈</span><h3>Absolute Credibility</h3><p>Instantly differentiate yourself in competitive job markets. When a company sees the III-Cipher, they see a person of verified reliability.</p></div>
+        <div class="card" style="margin-bottom:22px"><span class="icon">🛡️</span><h3>Relational Security</h3><p>Build instant trust with new connections, partners, and communities. Your "Cape" serves as your moral passport.</p></div>
+        <div class="card"><span class="icon">🌳</span><h3>Legacy Archival</h3><p>Protect your family heritage through the "Tree Protocol." Ensure your good deeds are a permanent record in the Solomon Kin LLC Ledger.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
 
-    <footer>
-        &copy; 2026 SKR-VEX CareerKin System | Secure Kinship Registry
-    </footer>
+<section class="band">
+  <div class="wrap">
+    <div class="center"><div class="eyebrow">The Registry at a Glance</div><h2>Verified up front. Hireable on sight.</h2></div>
+    <div class="stat-row" style="margin-top:44px">
+      <div><span class="stat-num">104</span><span class="stat-lbl">Professional Kinships</span></div>
+      <div><span class="stat-num">3</span><span class="stat-lbl">Verification Tiers</span></div>
+      <div><span class="stat-num">12-Digit</span><span class="stat-lbl">III-Cipher Issued</span></div>
+      <div><span class="stat-num">Zero-Lag</span><span class="stat-lbl">Recruiter Proof Access</span></div>
+    </div>
+  </div>
+</section>
 
-    <script>
-        // Relational Data: The Profession List
-        const kins = [
-            "Accountants", "Architects", "Analysts", "Attorneys",
-            "Biologists", "Baristas", "Builders", "Biomedical Techs",
-            "Carpenters", "Chefs", "Civil Engineers", "Copywriters",
-            "Data Scientists", "Drivers (CDL)", "Dental Hygienists", "Designers",
-            "Electricians", "Editors", "Economics Experts", "Event Planners",
-            "Financial Advisors", "Foremen", "Fitness Trainers", "Flight Attendants",
-            "Graphic Designers", "General Contractors", "Geologists", "Gov Agents",
-            "Healthcare Workers", "HR Managers", "Hospitality Staff", "Horticulturists",
-            "IT Specialists", "Insurance Agents", "Interior Designers", "Investigators",
-            "Janitorial Managers", "Journalists", "Jewelers", "Junior Devs",
-            "Kinesiologists", "Kitchen Designers", "Knowledge Officers", "Key Accounts",
-            "Logistics Coordinators", "Lawyers", "Landscape Architects", "Lab Techs",
-            "Marketing Directors", "Mechanical Engineers", "Medical Assistants", "Machinists",
-            "Nurses", "Network Architects", "Nutritionists", "Notaries",
-            "Operations Leads", "Optometrists", "Office Admins", "Online Educators",
-            "Project Managers", "Plumbers", "Pharmacists", "Photographers",
-            "Quality Analysts", "Quantity Surveyors", "Quarry Managers", "QuickBooks Pros",
-            "Real Estate Agents", "Recruiters", "Radiologists", "Research Scientists",
-            "Software Engineers", "Security Consultants", "Sales Executives", "Social Workers",
-            "Technicians", "Truck Drivers", "Teachers", "Translators",
-            "UI/UX Designers", "Upholsterers", "Underwriters", "Urban Planners",
-            "Veterinarians", "Video Editors", "Virtual Assistants", "Vocal Coaches",
-            "Warehouse Leads", "Web Developers", "Writers", "Welders",
-            "X-Ray Techs", "Yacht Crew", "Yoga Instructors", "Zoologists"
-        ];
+<section class="section">
+  <div class="wrap">
+    <div class="center"><div class="eyebrow">The Boutique</div><h2>Shop for Kin by profession</h2><p class="lede">A secure community where talent is verified up front. Browse the kinships — every card is a profession whose members carry anchored identities and tiered proof.</p></div>
+    <div class="boutique-grid" id="homeGrid" style="margin-top:40px"></div>
+    <p class="center" style="margin-top:34px"><a class="btn btn-dark" href="categories.html">Browse All 104 Kinships</a></p>
+  </div>
+</section>
 
-        const grid = document.getElementById('profGrid');
+<section class="section" style="background:#fff;border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)">
+  <div class="wrap">
+    <div class="center"><div class="eyebrow">How Verification Works</div><h2>Three tiers of proof, one anchored identity</h2></div>
+    <div class="flow" style="margin-top:44px">
+      <div class="step"><div class="num">TIER 01</div><h3>Identity Anchor</h3><p>Anchor your profile with a state-issued ID or passport. Your unique 12-digit III-Cipher is generated and your digital identity badge is issued. Every person in the Boutique is exactly who they say they are.</p></div>
+      <div class="step"><div class="num">TIER 02</div><h3>Credentials Vault</h3><p>Add your passport, diplomas, licences and certifications to the encrypted Vault. Recruiters see verified badges — documents themselves move only under your timed-access grant.</p></div>
+      <div class="step"><div class="num">TIER 03</div><h3>Full Proof of Work</h3><p>Employment history verified with geographic coordinates and supervisor-locked records. Recruiters see the where and the when — before the first interview. Zero-lag hiring.</p></div>
+    </div>
+    <p class="center" style="margin-top:36px"><a class="btn btn-gold" href="register.html">Commence Anchor — Free to Join</a> <a class="btn btn-ghost" href="verification.html">How It Works</a></p>
+  </div>
+</section>
 
-        kins.forEach(title => {
-            const card = document.createElement('a');
-            card.href = `category.html?type=${title.toLowerCase()}`;
-            card.className = 'prof-card';
-            card.innerHTML = `<h3>${title}</h3><span>Vetted Ready</span>`;
-            grid.appendChild(card);
-        });
-    </script>
+<section class="section">
+  <div class="wrap center">
+    <div class="eyebrow">The Character Levels</div>
+    <h2>Anchor. Audit. Seal.</h2>
+    <p class="lede">Beyond the registry, the Index certifies character itself — from your Identity Anchor to the Sovereign Seal, the highest priority in the Global Ledger.</p>
+    <p style="margin-top:22px"><a class="btn btn-dark" href="pricing.html">See the Levels &amp; Memberships</a></p>
+  </div>
+</section>
+<script src="assets/data.js"></script>
+<script>
+(function(){
+  var featured = ["Software Engineers","Nurses","Electricians","Data Scientists","Teachers","Welders","Chefs","Project Managers","Architects","Logistics Coordinators","Attorneys","Web Developers"];
+  var grid = document.getElementById('homeGrid');
+  featured.forEach(function(name){
+    var members = window.KIN_DATA.membersFor(name).length;
+    var a = document.createElement('a');
+    a.className = 'prof-card';
+    a.href = 'category.html?type=' + encodeURIComponent(name);
+    a.innerHTML = '<h3>' + name + '</h3><span>Vetted Ready</span>' + (members ? '<span class="count">' + members + ' founding member' + (members>1?'s':'') + '</span>' : '');
+    grid.appendChild(a);
+  });
+})();
+</script>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-col"><h4>Parentage</h4><ul><li><a href="about.html">Solomon Kin LLC</a></li>
+<li><a href="legal.html">Main — Legal Door</a></li>
+<li><a href="about.html">Research & Development</a></li>
+<li><a href="enterprise.html">Sovereign Holdings</a></li></ul></div>
+<div class="footer-col"><h4>Identity Flow</h4><ul><li><a href="verification.html">Identity Anchor (SSN)</a></li>
+<li><a href="tree-protocol.html">The Tree Protocol</a></li>
+<li><a href="cape-ledger.html">The Cape Ledger</a></li>
+<li><a href="verify.html">Verification Retrieval</a></li></ul></div>
+<div class="footer-col"><h4>B2B / Enterprise</h4><ul><li><a href="enterprise.html">Corporate Ratings (EII)</a></li>
+<li><a href="enterprise.html">Data Solutions API</a></li>
+<li><a href="enterprise.html">Educator Benchmarking</a></li>
+<li><a href="enterprise.html">Professional Trade Link</a></li></ul></div>
+<div class="footer-col"><h4>Support</h4><ul><li><a href="help.html">Help Center</a></li>
+<li><a href="appeals.html">Dispute Resolution</a></li>
+<li><a href="appeals.html">Character Appeals</a></li>
+<li><a href="status.html">System Status</a></li></ul></div>
+<div class="footer-col"><h4>Legal Door</h4><ul><li><a href="privacy.html">Privacy (SSN Vault)</a></li>
+<li><a href="terms.html">Terms of Character</a></li>
+<li><a href="legal.html">Self-Licensing Policy</a></li>
+<li><a href="legal.html">Compliance Guidelines</a></li></ul></div>
+
+    </div>
+    <div class="footer-brand">
+      <img src="assets/logo-lockup.svg" alt="Official III logo — Integrity Identification Index, Est. 2024" loading="lazy" width="300" height="215">
+      <p>© 2026 Integrity Identification Index, Inc. | All Records Managed by Solomon Kin LLC.</p>
+    </div>
+    <div class="network-line">The Solomon Kin Network: <a href="https://solomonkinllc.com">Solomon Kin LLC</a> · <a href="https://solomonkinrecords.com">Solomon Kin Records</a> · <a href="https://castaistars.com">Cast AI Stars</a> · <a href="https://kinrealmpictures.com">KinRealm</a> · <a href="https://realaiid.com">REALAiiD</a> · <a href="https://harborlinkpartners.com">HarborLink Partners</a> · <a href="https://solomonkinconstruction.com">Solomon Kin Construction</a> · <a href="https://kinyellow.com">Kin Yellow</a></div>
+  </div>
+</footer>
+<script src="assets/kin-config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="assets/kin-auth.js"></script>
+<script src="assets/site.js"></script>
 </body>
 </html>

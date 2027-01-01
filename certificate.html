@@ -1,116 +1,161 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Verification Certificate | SKR-VEX Protocol</title>
-    <style>
-        :root {
-            --kin-blue: #0052cc;
-            --vetted-green: #36b37e;
-            --dark-vault: #172b4d;
-            --cert-gold: #c5a059;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Certificate of Tier 3 Verification | KinIDIndex</title>
+<meta name="description" content="The print-ready SKR-VEX certificate of Tier 3 verification: identity ID, III-Cipher, verified employment coordinates, passport status and registry hash.">
+<link rel="canonical" href="https://kinidindex.com/certificate.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="KinIDIndex — Integrity Identification Index">
+<meta property="og:title" content="Certificate of Tier 3 Verification | KinIDIndex">
+<meta property="og:description" content="The print-ready SKR-VEX certificate of Tier 3 verification: identity ID, III-Cipher, verified employment coordinates, passport status and registry hash.">
+<meta property="og:url" content="https://kinidindex.com/certificate.html">
+<meta property="og:image" content="https://kinidindex.com/assets/logo-lockup.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Certificate of Tier 3 Verification | KinIDIndex">
+<meta name="twitter:description" content="The print-ready SKR-VEX certificate of Tier 3 verification: identity ID, III-Cipher, verified employment coordinates, passport status and registry hash.">
+<meta name="twitter:image" content="https://kinidindex.com/assets/logo-lockup.svg">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Integrity Identification Index", "alternateName": ["III", "KinIDIndex", "SKR-VEX CareerKin"], "url": "https://kinidindex.com/", "logo": "https://kinidindex.com/assets/logo-lockup.svg", "foundingDate": "2024", "description": "The global standard for character verification and the professional registry where talent is verified up front \u2014 identity, credentials, character and proof of work, anchored before the first interview.", "parentOrganization": {"@type": "Organization", "name": "Solomon Kin LLC"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "KinIDIndex", "url": "https://kinidindex.com/", "potentialAction": {"@type": "SearchAction", "target": "https://kinidindex.com/registry.html?q={query}", "query-input": "required name=query"}}</script>
 
-        body { font-family: 'Inter', sans-serif; background: #515e72; margin: 0; padding: 50px 20px; display: flex; justify-content: center; }
-        
-        /* The Certificate Paper */
-        .certificate { 
-            background: white; 
-            width: 100%; 
-            max-width: 800px; 
-            padding: 60px; 
-            position: relative; 
-            border: 20px solid var(--dark-vault); 
-            box-shadow: 0 20px 50px rgba(0,0,0,0.3);
-            background-image: radial-gradient(#f9f9f9 2px, transparent 2px);
-            background-size: 30px 30px;
-        }
-
-        .cert-border-inner { border: 2px solid var(--cert-gold); padding: 40px; height: 100%; position: relative; }
-
-        .header { text-align: center; margin-bottom: 40px; }
-        .header h1 { font-size: 1rem; letter-spacing: 5px; color: var(--cert-gold); text-transform: uppercase; margin: 0; }
-        .logo-seal { font-size: 3rem; margin: 20px 0; display: block; }
-
-        .recipient { text-align: center; margin: 40px 0; }
-        .recipient h2 { font-size: 3rem; font-family: 'serif'; margin: 10px 0; color: var(--dark-vault); border-bottom: 1px solid #eee; display: inline-block; padding: 0 40px; }
-        
-        .claim { text-align: center; font-style: italic; color: #505f79; margin-bottom: 40px; }
-
-        /* The Vetting Data Grid */
-        .vetting-data { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; border-top: 2px solid #eee; padding-top: 30px; margin-top: 30px; }
-        .data-item { font-size: 0.8rem; }
-        .data-label { font-weight: bold; color: var(--cert-gold); text-transform: uppercase; display: block; }
-        .data-value { font-family: monospace; font-size: 0.95rem; color: var(--dark-vault); }
-
-        /* Footer Seals */
-        .footer { display: flex; justify-content: space-between; align-items: flex-end; margin-top: 60px; }
-        .signature { border-top: 1px solid var(--dark-vault); width: 200px; text-align: center; padding-top: 5px; font-family: 'Dancing Script', cursive; font-size: 1.2rem; }
-        .qr-code { width: 80px; height: 80px; background: #eee; border: 1px solid #ddd; display: flex; align-items: center; justify-content: center; font-size: 0.5rem; text-align: center; }
-
-        @media print {
-            body { background: white; padding: 0; }
-            .certificate { box-shadow: none; border: 10px solid var(--dark-vault); }
-            .btn-print { display: none; }
-        }
-
-        .btn-print { position: fixed; top: 20px; right: 20px; background: var(--vetted-green); color: white; padding: 12px 25px; border-radius: 5px; text-decoration: none; font-weight: bold; cursor: pointer; border: none; }
-    </style>
 </head>
 <body>
+<header class="site-header">
+  <div class="nav-inner">
+    <a class="brand" href="index.html" aria-label="KinIDIndex home">
+      <img src="assets/logo-mark.svg" alt="III — Integrity Identification Index shield logo" width="42" height="46">
+      <span class="brand-text">
+        <span class="brand-name">Kin<em>ID</em>Index</span>
+        <span class="brand-sub">Integrity Identification Index</span>
+      </span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="registry.html">Registry</a>
+<a href="categories.html">The Boutique</a>
+<a href="jobs.html">Jobs</a>
+<a href="verification.html">Verification</a>
+<a href="enterprise.html">Enterprise</a>
+<a href="community.html">Community</a>
+<a href="pricing.html">Pricing</a>
+      <a href="login.html" id="navLogin">Log In</a>
+      <a href="register.html" class="nav-cta">Join the Registry</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navOverlay"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<div class="nav-overlay" id="navOverlay" role="dialog" aria-label="Site navigation">
+  <div class="nav-overlay-head">
+    <a class="brand" href="index.html"><img src="assets/logo-mark.svg" alt="III shield logo" width="38" height="42"><span class="brand-text"><span class="brand-name">Kin<em>ID</em>Index</span></span></a>
+    <button class="nav-close" aria-label="Close navigation menu">Close ✕</button>
+  </div>
+  <div class="nav-group"><h4>The Market</h4><a href="index.html">Home<small>Your character is your most valuable asset</small></a>
+<a href="categories.html">The Boutique<small>104 verified kinships, A–Z</small></a>
+<a href="registry.html">Public Registry<small>Every anchored member, searchable</small></a>
+<a href="jobs.html">Live Job Feed<small>Openings matched to verified tiers</small></a>
+<a href="success.html">Success Stories<small>Kinship in action</small></a>
+<a href="community.html">Kinship Forum<small>The verified community</small></a></div>
+<div class="nav-group"><h4>Identity Vault</h4><a href="register.html">Join the Registry<small>Create your digital ID</small></a>
+<a href="login.html">Log In<small>Return to your vault</small></a>
+<a href="dashboard.html">Member Dashboard<small>Your vault, activity and alerts</small></a>
+<a href="profile.html">Verified Profile<small>The public proof page</small></a>
+<a href="certificate.html">Tier 3 Certificate<small>Print-ready verification certificate</small></a>
+<a href="verify.html">Verification Retrieval<small>Look up an III-Cipher</small></a>
+<a href="mobile-app.html">Mobile Vault<small>Your identity, in your pocket</small></a></div>
+<div class="nav-group"><h4>Business Tools</h4><a href="recruit.html">Recruiter Pipeline<small>Vetted talent, zero-lag</small></a>
+<a href="partner-post.html">Post a Job<small>Partner classifieds</small></a>
+<a href="enterprise.html">Enterprise Solutions<small>EII ratings, API, bulk onboarding</small></a>
+<a href="demo.html">Request a Demo<small>A guided tour of the protocol</small></a>
+<a href="messages.html">Secure Messaging<small>Timed-access document exchange</small></a>
+<a href="pricing.html">Pricing<small>Verification levels & memberships</small></a></div>
+<div class="nav-group"><h4>The Protocol</h4><a href="about.html">The Protocol<small>System philosophy & the Vault Standard</small></a>
+<a href="verification.html">Science of Integrity<small>How verification works</small></a>
+<a href="cape-ledger.html">The Cape Ledger<small>Good deeds, permanently recorded</small></a>
+<a href="tree-protocol.html">Tree Protocol<small>Legacy & family archival</small></a>
+<a href="help.html">Help Center<small>Answers for kin and recruiters</small></a>
+<a href="appeals.html">Disputes & Appeals<small>Resolution and character appeals</small></a>
+<a href="status.html">System Status<small>Live network transparency</small></a>
+<a href="press.html">Press Kit<small>Brand assets & media</small></a>
+<a href="legal.html">The Legal Door<small>Self-licensing & compliance</small></a>
+<a href="privacy.html">Privacy — SSN Vault<small>How your data is protected</small></a>
+<a href="terms.html">Terms of Character<small>The rules of the kinship</small></a>
+<a href="sitemap.html">Network Architecture<small>Every node of the index</small></a></div>
 
-    <button class="btn-print" onclick="window.print()">Download / Print PDF</button>
+</div>
 
+<section class="section tight" style="background:#515E72;padding-top:56px">
+  <div class="wrap">
+    <p class="no-print" style="text-align:right;margin-bottom:18px"><button class="btn btn-green" onclick="window.print()">Download / Print PDF</button></p>
+    <h1 class="visually-hidden">Certificate of Verification — Marcus Holloway</h1>
     <div class="certificate">
-        <div class="cert-border-inner">
-            <div class="header">
-                <h1>Secure Kinship Registry</h1>
-                <span class="logo-seal">🛡️</span>
-                <p>CERTIFICATE OF TIER 3 VERIFICATION</p>
-            </div>
-
-            <div class="recipient">
-                <p>This is to certify that</p>
-                <h2>Marcus Holloway</h2>
-                <p>has successfully anchored their professional identity within the</p>
-                <p><strong>Software Engineering Kinship</strong></p>
-            </div>
-
-            <div class="claim">
-                "Verified via SKR-VEX Protocol 1.04: Identity, Credentials, and Physical Employment History."
-            </div>
-
-            <div class="vetting-data">
-                <div class="data-item">
-                    <span class="data-label">Identity ID</span>
-                    <span class="data-value">VEX-9982-CA-USA</span>
-                </div>
-                <div class="data-item">
-                    <span class="data-label">Verified Coordinate (Sony)</span>
-                    <span class="data-value">37.5606° N, 122.3255° W</span>
-                </div>
-                <div class="data-item">
-                    <span class="data-label">Passport Status</span>
-                    <span class="data-value">Anchored & Encrypted</span>
-                </div>
-                <div class="data-item">
-                    <span class="data-label">Registry Hash</span>
-                    <span class="data-value">0x7F2B...E891</span>
-                </div>
-            </div>
-
-            <div class="footer">
-                <div>
-                    <div class="signature">Director of Registry</div>
-                    <p style="font-size: 0.7rem; color: #6b778c;">SKR-VEX Systems Architecture</p>
-                </div>
-                <div class="qr-code">
-                    [QR CODE]<br>SCAN TO<br>VALIDATE
-                </div>
-            </div>
+      <div class="cert-inner">
+        <img src="assets/logo-mark.svg" alt="III shield logo" width="72" height="79">
+        <p style="letter-spacing:5px;color:var(--gold-deep);text-transform:uppercase;font-size:.85rem;margin:14px 0 0">Secure Kinship Registry</p>
+        <p style="font-weight:700;letter-spacing:2px;margin:6px 0 0">CERTIFICATE OF TIER 3 VERIFICATION</p>
+        <div style="margin:34px 0">
+          <p style="margin:0">This is to certify that</p>
+          <h2>Marcus Holloway</h2>
+          <p>has successfully anchored their professional identity within the</p>
+          <p><strong>Software Engineering Kinship</strong></p>
         </div>
+        <p style="font-style:italic;color:#505F79">"Verified via SKR-VEX Protocol 1.04: Identity, Credentials, and Physical Employment History."</p>
+        <div class="vetting-data">
+          <div><span class="data-label">Identity ID</span><span class="data-value">VEX-9982-CA-USA</span></div>
+          <div><span class="data-label">III-Cipher</span><span class="data-value">4821 7730 5519</span></div>
+          <div><span class="data-label">Verified Coordinate (Sony)</span><span class="data-value">37.5606° N, 122.3255° W</span></div>
+          <div><span class="data-label">Passport Status</span><span class="data-value">Anchored &amp; Encrypted</span></div>
+          <div><span class="data-label">Registry Hash</span><span class="data-value">0x7F2B…E891</span></div>
+          <div><span class="data-label">Integrity Score</span><span class="data-value">98 / 100</span></div>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:flex-end;margin-top:52px;flex-wrap:wrap;gap:20px">
+          <div style="text-align:center"><div style="border-top:1px solid var(--midnight);width:200px;padding-top:6px;font-family:var(--serif);font-style:italic">Director of Registry</div><p style="font-size:.68rem;color:#6B778C;margin:4px 0 0">SKR-VEX Systems Architecture</p></div>
+          <div style="width:84px;height:84px;background:#F7F5EF;border:1px solid var(--gold);display:flex;align-items:center;justify-content:center;font-size:.52rem;text-align:center;color:#6B778C">QR<br>SCAN TO<br>VALIDATE</div>
+        </div>
+      </div>
     </div>
+    <p class="no-print center" style="color:#E1E8ED;margin-top:22px;font-size:.9rem">Members receive their own certificate at Tier 3 — this is the registry's founding certificate pattern. Validate any certificate at <a href="verify.html" style="color:var(--gold-bright)">Verification Retrieval</a>.</p>
+  </div>
+</section>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-col"><h4>Parentage</h4><ul><li><a href="about.html">Solomon Kin LLC</a></li>
+<li><a href="legal.html">Main — Legal Door</a></li>
+<li><a href="about.html">Research & Development</a></li>
+<li><a href="enterprise.html">Sovereign Holdings</a></li></ul></div>
+<div class="footer-col"><h4>Identity Flow</h4><ul><li><a href="verification.html">Identity Anchor (SSN)</a></li>
+<li><a href="tree-protocol.html">The Tree Protocol</a></li>
+<li><a href="cape-ledger.html">The Cape Ledger</a></li>
+<li><a href="verify.html">Verification Retrieval</a></li></ul></div>
+<div class="footer-col"><h4>B2B / Enterprise</h4><ul><li><a href="enterprise.html">Corporate Ratings (EII)</a></li>
+<li><a href="enterprise.html">Data Solutions API</a></li>
+<li><a href="enterprise.html">Educator Benchmarking</a></li>
+<li><a href="enterprise.html">Professional Trade Link</a></li></ul></div>
+<div class="footer-col"><h4>Support</h4><ul><li><a href="help.html">Help Center</a></li>
+<li><a href="appeals.html">Dispute Resolution</a></li>
+<li><a href="appeals.html">Character Appeals</a></li>
+<li><a href="status.html">System Status</a></li></ul></div>
+<div class="footer-col"><h4>Legal Door</h4><ul><li><a href="privacy.html">Privacy (SSN Vault)</a></li>
+<li><a href="terms.html">Terms of Character</a></li>
+<li><a href="legal.html">Self-Licensing Policy</a></li>
+<li><a href="legal.html">Compliance Guidelines</a></li></ul></div>
 
+    </div>
+    <div class="footer-brand">
+      <img src="assets/logo-lockup.svg" alt="Official III logo — Integrity Identification Index, Est. 2024" loading="lazy" width="300" height="215">
+      <p>© 2026 Integrity Identification Index, Inc. | All Records Managed by Solomon Kin LLC.</p>
+    </div>
+    <div class="network-line">The Solomon Kin Network: <a href="https://solomonkinllc.com">Solomon Kin LLC</a> · <a href="https://solomonkinrecords.com">Solomon Kin Records</a> · <a href="https://castaistars.com">Cast AI Stars</a> · <a href="https://kinrealmpictures.com">KinRealm</a> · <a href="https://realaiid.com">REALAiiD</a> · <a href="https://harborlinkpartners.com">HarborLink Partners</a> · <a href="https://solomonkinconstruction.com">Solomon Kin Construction</a> · <a href="https://kinyellow.com">Kin Yellow</a></div>
+  </div>
+</footer>
+<script src="assets/kin-config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="assets/kin-auth.js"></script>
+<script src="assets/site.js"></script>
 </body>
 </html>

@@ -1,122 +1,171 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Post a Job | CareerKin Partner Portal</title>
-    <style>
-        :root {
-            --kin-blue: #0052cc;
-            --dark-vault: #172b4d;
-            --bg-light: #f4f5f7;
-            --partner-purple: #6554c0;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Post a Job — Partner Portal | KinIDIndex CareerKin</title>
+<meta name="description" content="Publish a classified job ad directly on the CareerKin Secure Exchange, pinned to the top of its kinship category, with a minimum verification tier you set.">
+<link rel="canonical" href="https://kinidindex.com/partner-post.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="KinIDIndex — Integrity Identification Index">
+<meta property="og:title" content="Post a Job — Partner Portal | KinIDIndex CareerKin">
+<meta property="og:description" content="Publish a classified job ad directly on the CareerKin Secure Exchange, pinned to the top of its kinship category, with a minimum verification tier you set.">
+<meta property="og:url" content="https://kinidindex.com/partner-post.html">
+<meta property="og:image" content="https://kinidindex.com/assets/logo-lockup.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Post a Job — Partner Portal | KinIDIndex CareerKin">
+<meta name="twitter:description" content="Publish a classified job ad directly on the CareerKin Secure Exchange, pinned to the top of its kinship category, with a minimum verification tier you set.">
+<meta name="twitter:image" content="https://kinidindex.com/assets/logo-lockup.svg">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Integrity Identification Index", "alternateName": ["III", "KinIDIndex", "SKR-VEX CareerKin"], "url": "https://kinidindex.com/", "logo": "https://kinidindex.com/assets/logo-lockup.svg", "foundingDate": "2024", "description": "The global standard for character verification and the professional registry where talent is verified up front \u2014 identity, credentials, character and proof of work, anchored before the first interview.", "parentOrganization": {"@type": "Organization", "name": "Solomon Kin LLC"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "KinIDIndex", "url": "https://kinidindex.com/", "potentialAction": {"@type": "SearchAction", "target": "https://kinidindex.com/registry.html?q={query}", "query-input": "required name=query"}}</script>
 
-        body { font-family: 'Inter', sans-serif; background: var(--bg-light); margin: 0; }
-        nav { background: var(--partner-purple); padding: 15px 5%; display: flex; align-items: center; color: white; }
-        .logo { font-weight: 800; color: white; text-decoration: none; font-size: 1.2rem; }
-
-        .container { max-width: 800px; margin: 40px auto; background: white; padding: 40px; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
-        h1 { color: var(--dark-vault); border-bottom: 2px solid var(--partner-purple); padding-bottom: 10px; }
-        
-        .form-section { margin-top: 30px; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
-        .full-width { grid-column: span 2; }
-
-        label { display: block; font-weight: 600; margin-bottom: 8px; color: #505f79; font-size: 0.9rem; }
-        input, select, textarea { width: 100%; padding: 12px; border: 1px solid #dfe1e6; border-radius: 6px; box-sizing: border-box; }
-        
-        .premium-tag { background: #eae6ff; color: var(--partner-purple); padding: 15px; border-radius: 8px; margin-bottom: 30px; font-weight: 500; }
-        
-        .submit-btn { 
-            grid-column: span 2; 
-            background: var(--partner-purple); 
-            color: white; 
-            padding: 18px; 
-            border: none; 
-            border-radius: 6px; 
-            font-size: 1.1rem; 
-            font-weight: bold; 
-            cursor: pointer; 
-            margin-top: 20px;
-        }
-    </style>
 </head>
 <body>
-
-    <nav>
-        <a href="index.html" class="logo">SKR-VEX <span>Partner Portal</span></a>
+<header class="site-header">
+  <div class="nav-inner">
+    <a class="brand" href="index.html" aria-label="KinIDIndex home">
+      <img src="assets/logo-mark.svg" alt="III — Integrity Identification Index shield logo" width="42" height="46">
+      <span class="brand-text">
+        <span class="brand-name">Kin<em>ID</em>Index</span>
+        <span class="brand-sub">Integrity Identification Index</span>
+      </span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="registry.html">Registry</a>
+<a href="categories.html">The Boutique</a>
+<a href="jobs.html">Jobs</a>
+<a href="verification.html">Verification</a>
+<a href="enterprise.html">Enterprise</a>
+<a href="community.html">Community</a>
+<a href="pricing.html">Pricing</a>
+      <a href="login.html" id="navLogin">Log In</a>
+      <a href="register.html" class="nav-cta">Join the Registry</a>
     </nav>
+    <button class="nav-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navOverlay"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<div class="nav-overlay" id="navOverlay" role="dialog" aria-label="Site navigation">
+  <div class="nav-overlay-head">
+    <a class="brand" href="index.html"><img src="assets/logo-mark.svg" alt="III shield logo" width="38" height="42"><span class="brand-text"><span class="brand-name">Kin<em>ID</em>Index</span></span></a>
+    <button class="nav-close" aria-label="Close navigation menu">Close ✕</button>
+  </div>
+  <div class="nav-group"><h4>The Market</h4><a href="index.html">Home<small>Your character is your most valuable asset</small></a>
+<a href="categories.html">The Boutique<small>104 verified kinships, A–Z</small></a>
+<a href="registry.html">Public Registry<small>Every anchored member, searchable</small></a>
+<a href="jobs.html">Live Job Feed<small>Openings matched to verified tiers</small></a>
+<a href="success.html">Success Stories<small>Kinship in action</small></a>
+<a href="community.html">Kinship Forum<small>The verified community</small></a></div>
+<div class="nav-group"><h4>Identity Vault</h4><a href="register.html">Join the Registry<small>Create your digital ID</small></a>
+<a href="login.html">Log In<small>Return to your vault</small></a>
+<a href="dashboard.html">Member Dashboard<small>Your vault, activity and alerts</small></a>
+<a href="profile.html">Verified Profile<small>The public proof page</small></a>
+<a href="certificate.html">Tier 3 Certificate<small>Print-ready verification certificate</small></a>
+<a href="verify.html">Verification Retrieval<small>Look up an III-Cipher</small></a>
+<a href="mobile-app.html">Mobile Vault<small>Your identity, in your pocket</small></a></div>
+<div class="nav-group"><h4>Business Tools</h4><a href="recruit.html">Recruiter Pipeline<small>Vetted talent, zero-lag</small></a>
+<a href="partner-post.html">Post a Job<small>Partner classifieds</small></a>
+<a href="enterprise.html">Enterprise Solutions<small>EII ratings, API, bulk onboarding</small></a>
+<a href="demo.html">Request a Demo<small>A guided tour of the protocol</small></a>
+<a href="messages.html">Secure Messaging<small>Timed-access document exchange</small></a>
+<a href="pricing.html">Pricing<small>Verification levels & memberships</small></a></div>
+<div class="nav-group"><h4>The Protocol</h4><a href="about.html">The Protocol<small>System philosophy & the Vault Standard</small></a>
+<a href="verification.html">Science of Integrity<small>How verification works</small></a>
+<a href="cape-ledger.html">The Cape Ledger<small>Good deeds, permanently recorded</small></a>
+<a href="tree-protocol.html">Tree Protocol<small>Legacy & family archival</small></a>
+<a href="help.html">Help Center<small>Answers for kin and recruiters</small></a>
+<a href="appeals.html">Disputes & Appeals<small>Resolution and character appeals</small></a>
+<a href="status.html">System Status<small>Live network transparency</small></a>
+<a href="press.html">Press Kit<small>Brand assets & media</small></a>
+<a href="legal.html">The Legal Door<small>Self-licensing & compliance</small></a>
+<a href="privacy.html">Privacy — SSN Vault<small>How your data is protected</small></a>
+<a href="terms.html">Terms of Character<small>The rules of the kinship</small></a>
+<a href="sitemap.html">Network Architecture<small>Every node of the index</small></a></div>
 
-    <div class="container">
-        <div class="premium-tag">✨ Internal Listing: Your job will be pinned to the top of the Boutique Professional categories.</div>
-        <h1>Post a Classified Job Ad</h1>
-        <p>List your opening directly on the CareerKin Secure Exchange.</p>
+</div>
 
-        <form id="jobForm" class="form-section">
-            <div class="full-width">
-                <label>Job Title</label>
-                <input type="text" placeholder="e.g. Senior Project Manager" required>
-            </div>
-
-            <div>
-                <label>Category (Kinship)</label>
-                <select id="kinSelect">
-                    </select>
-            </div>
-
-            <div>
-                <label>Employment Type</label>
-                <select>
-                    <option>Full-Time</option>
-                    <option>Contract (Verified)</option>
-                    <option>Temporary</option>
-                </select>
-            </div>
-
-            <div class="full-width">
-                <label>Location (City, State or 'Remote')</label>
-                <input type="text" placeholder="e.g. Sony HQ - San Mateo, CA" required>
-            </div>
-
-            <div class="full-width">
-                <label>Job Description & Requirements</label>
-                <textarea rows="6" placeholder="Describe the role and the specific tier of verification required..."></textarea>
-            </div>
-
-            <div>
-                <label>Required Minimum Tier</label>
-                <select>
-                    <option>Tier 1 (ID Verified)</option>
-                    <option>Tier 2 (ID + Passport Verified)</option>
-                    <option>Tier 3 (Full Employment History Verified)</option>
-                </select>
-            </div>
-
-            <div>
-                <label>Salary Range (Optional)</label>
-                <input type="text" placeholder="e.g. $90k - $120k">
-            </div>
-
-            <button type="submit" class="submit-btn">Publish to CareerKin Exchange</button>
-        </form>
+<section class="page-hero">
+  <div class="eyebrow">Partner Portal</div>
+  <h1>Post a Classified Job Ad</h1>
+  <p>List your opening directly on the CareerKin Secure Exchange. Internal listings are pinned to the top of their Boutique kinship category.</p>
+</section>
+<section class="section tight">
+  <div class="wrap">
+    <div class="form-card" style="max-width:820px">
+      <div class="notice-box" style="margin-top:0">✨ <strong>Internal Listing:</strong> your job will be pinned to the top of its kinship category for verified members.</div>
+      <form id="jobForm">
+        <div class="form-group"><label for="jt">Job Title</label><input id="jt" type="text" placeholder="e.g. Senior Project Manager" required></div>
+        <div class="grid grid-2" style="gap:18px">
+          <div class="form-group"><label for="kinSelect">Category (Kinship)</label><select id="kinSelect" required></select></div>
+          <div class="form-group"><label for="etype">Employment Type</label><select id="etype"><option>Full-Time</option><option>Contract (Verified)</option><option>Temporary</option></select></div>
+        </div>
+        <div class="form-group"><label for="loc">Location (City, State or “Remote”)</label><input id="loc" type="text" placeholder="e.g. San Mateo, CA" required></div>
+        <div class="form-group"><label for="desc">Job Description &amp; Requirements</label><textarea id="desc" rows="6" placeholder="Describe the role and the verification tier it requires…"></textarea></div>
+        <div class="grid grid-2" style="gap:18px">
+          <div class="form-group"><label for="tier">Required Minimum Tier</label><select id="tier"><option>Tier 1 (ID Verified)</option><option>Tier 2 (ID + Passport Verified)</option><option>Tier 3 (Full Employment History Verified)</option></select></div>
+          <div class="form-group"><label for="sal">Salary Range (Optional)</label><input id="sal" type="text" placeholder="e.g. $90k – $120k"></div>
+        </div>
+        <div class="form-msg" id="postMsg"></div>
+        <button class="btn btn-gold btn-block" type="submit">Publish to CareerKin Exchange</button>
+        <p style="font-size:.85rem;color:#6B778C;margin-top:14px">Publishing activates with your partner account on the unified platform. Listings are reviewed against the registry's anti-fraud protocol before they pin.</p>
+      </form>
     </div>
+  </div>
+</section>
+<script src="assets/data.js"></script>
+<script>
+(function(){
+  var sel = document.getElementById('kinSelect');
+  window.KIN_DATA.PROFESSIONS.forEach(function(p){
+    var o = document.createElement('option'); o.value = p; o.textContent = p; sel.appendChild(o);
+  });
+  document.getElementById('jobForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var msg = document.getElementById('postMsg');
+    msg.className = 'form-msg show ok';
+    msg.textContent = 'Listing received. Sign in with your partner account to complete publication — your ad will appear at the top of the results for its kinship category.';
+  });
+})();
+</script>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-col"><h4>Parentage</h4><ul><li><a href="about.html">Solomon Kin LLC</a></li>
+<li><a href="legal.html">Main — Legal Door</a></li>
+<li><a href="about.html">Research & Development</a></li>
+<li><a href="enterprise.html">Sovereign Holdings</a></li></ul></div>
+<div class="footer-col"><h4>Identity Flow</h4><ul><li><a href="verification.html">Identity Anchor (SSN)</a></li>
+<li><a href="tree-protocol.html">The Tree Protocol</a></li>
+<li><a href="cape-ledger.html">The Cape Ledger</a></li>
+<li><a href="verify.html">Verification Retrieval</a></li></ul></div>
+<div class="footer-col"><h4>B2B / Enterprise</h4><ul><li><a href="enterprise.html">Corporate Ratings (EII)</a></li>
+<li><a href="enterprise.html">Data Solutions API</a></li>
+<li><a href="enterprise.html">Educator Benchmarking</a></li>
+<li><a href="enterprise.html">Professional Trade Link</a></li></ul></div>
+<div class="footer-col"><h4>Support</h4><ul><li><a href="help.html">Help Center</a></li>
+<li><a href="appeals.html">Dispute Resolution</a></li>
+<li><a href="appeals.html">Character Appeals</a></li>
+<li><a href="status.html">System Status</a></li></ul></div>
+<div class="footer-col"><h4>Legal Door</h4><ul><li><a href="privacy.html">Privacy (SSN Vault)</a></li>
+<li><a href="terms.html">Terms of Character</a></li>
+<li><a href="legal.html">Self-Licensing Policy</a></li>
+<li><a href="legal.html">Compliance Guidelines</a></li></ul></div>
 
-    <script>
-        // Use the same list to keep data relational
-        const kins = ["Accountants", "Architects", "Analysts", "Attorneys", "Builders", "Carpenters", "Chefs", "Data Scientists", "Drivers (CDL)", "Electricians", "Engineers", "Healthcare Workers", "IT Specialists", "Nurses", "Plumbers", "Software Engineers", "Teachers", "Welders"];
-        const select = document.getElementById('kinSelect');
-        kins.sort().forEach(k => {
-            const o = document.createElement('option');
-            o.value = k.toLowerCase();
-            o.innerText = k;
-            select.appendChild(o);
-        });
-
-        document.getElementById('jobForm').onsubmit = function(e) {
-            e.preventDefault();
-            alert("Success! Your classified ad has been posted. It will now appear at the top of the results for your selected category.");
-            window.location.href = "index.html";
-        };
-    </script>
+    </div>
+    <div class="footer-brand">
+      <img src="assets/logo-lockup.svg" alt="Official III logo — Integrity Identification Index, Est. 2024" loading="lazy" width="300" height="215">
+      <p>© 2026 Integrity Identification Index, Inc. | All Records Managed by Solomon Kin LLC.</p>
+    </div>
+    <div class="network-line">The Solomon Kin Network: <a href="https://solomonkinllc.com">Solomon Kin LLC</a> · <a href="https://solomonkinrecords.com">Solomon Kin Records</a> · <a href="https://castaistars.com">Cast AI Stars</a> · <a href="https://kinrealmpictures.com">KinRealm</a> · <a href="https://realaiid.com">REALAiiD</a> · <a href="https://harborlinkpartners.com">HarborLink Partners</a> · <a href="https://solomonkinconstruction.com">Solomon Kin Construction</a> · <a href="https://kinyellow.com">Kin Yellow</a></div>
+  </div>
+</footer>
+<script src="assets/kin-config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="assets/kin-auth.js"></script>
+<script src="assets/site.js"></script>
 </body>
 </html>
